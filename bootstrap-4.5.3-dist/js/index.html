@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap-4.5.3-dist/css/bootstrap.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: var(--navy);">
+        <a class="navbar-brand font-weight-bold" href="#" data-page="home">
+           <i class="fas fa-shapes navbar-brand-icon mr-2"></i> Politeknik Cakra Nusantara
+        </a>
+
+        <button class="navbar-toggler" type="button" data-toggler="collapse" data-target="#navbarLinks" aria-controls="navbarLinks" aria-expanded="false">
+            <span class="navbar-toggle-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarLinks">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link nav-link-page active text-white" href="#" data-page="home">Home</a>
+                </li>
+                  <li  class="nav-item">
+                    <a class="nav-link nav-link-page active text-white-50"  href="#" data-page="akademik">Akademik</a>
+                </li>
+                  <li  class="nav-item">
+                    <a class="nav-link nav-link-page active text-white-50"  href="#" data-page="dosen">Dosen</a>
+                </li>
+                  <li  class="nav-item ml-lg-2">
+                    <a class="nav-link btn btn-warning btn-sm text-dark font-weight-bold px-3"  href="#" data-page="kontak">Kontak <i class="fas fa-arrow-right ml-1"></i></a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div id="page-home" class="page-view active" style="padding: top 56px;">
+        <h1>HALAMAN Home</h1>
+    </div>
+     <div id="page-akademik" class="page-view" style="padding: top 56px;">
+        <h1>HALAMAN Akademik</h1>
+    </div>
+     <div id="page-dosen" class="page-view" style="padding: top 56px;">
+        <h1>HALAMAN Dosen</h1>
+    </div>
+     <div id="page-kontak" class="page-view" style="padding: top 56px;">
+        <h1>HALAMAN Kontak</h1>
+    </div>
+</body>
+</html>
